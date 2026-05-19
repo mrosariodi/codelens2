@@ -1,0 +1,7 @@
+- need a process to generate control flow diagrams for a c code base.
+- use clang static analyzer
+- think about this process and draft a process in controlFlow.md
+
+===
+- review controlFlow.md
+- create script generate control flow diagrams from a specified c code base.  code base is specified by path
